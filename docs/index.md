@@ -1,25 +1,23 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: "Areal-hr-test-2026"
-  text: "Site for hr employeers"
-  tagline: My great project tagline
+  name: 'Areal HR'
+  text: 'Документация'
+  tagline: Система кадрового учёта
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: API
+      link: /api/files
     - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: Архитектура
+      link: /architecture
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: NestJS API
+    details: REST API для управления сотрудниками, файлами и кадровыми операциями
+  - title: PostgreSQL
+    details: База данных в третьей нормальной форме
+  - title: MinIO
+    details: Хранилище файлов для сканов документов
 ---
-

@@ -1,28 +1,32 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "Areal-hr-test-2026",
-  description: "Site for hr employeers",
+  title: "Areal HR",
+  description: "Система кадрового учёта",
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: 'Главная', link: '/' },
+      { text: 'API', link: '/api/files' },
+      { text: 'Архитектура', link: '/architecture' }
     ],
 
     sidebar: [
       {
-        text: 'Examples',
+        text: 'API',
         items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
+          { text: 'Файлы', link: '/api/files' }
+        ]
+      },
+      {
+        text: 'Общее',
+        items: [
+          { text: 'Архитектура', link: '/architecture' }
         ]
       }
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/твой-юзернейм/areal-hr-test-2026' }
     ]
   }
 })
