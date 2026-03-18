@@ -1,9 +1,12 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
+import { FilesModule } from './files/files.module';
 
 @Module({
-  imports: [],
-  controllers: [AppController],
+  imports: [FilesModule],
+  controllers: [
+    AppController,
+  ],
   providers: [],
 })
 export class AppModule {}
